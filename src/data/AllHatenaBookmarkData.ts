@@ -1,4 +1,4 @@
-export const TotalHatenaBookmarkCount = 9912;
+export const TotalHatenaBookmarkCount = 9909;
 
 export const AllHatenaBookmarkData = [
   {
@@ -59,7 +59,7 @@ export const AllHatenaBookmarkData = [
   {
     "title": "買ってよかったもの(2024年版)",
     "url": "https://note.com/samurai_se/n/n51f84af1d382",
-    "count": 245
+    "count": 242
   },
   {
     "title": "落ちてるボールを拾わせる技術",

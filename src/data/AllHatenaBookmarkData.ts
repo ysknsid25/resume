@@ -1,10 +1,10 @@
-export const TotalHatenaBookmarkCount = 9909;
+export const TotalHatenaBookmarkCount = 9910;
 
 export const AllHatenaBookmarkData = [
   {
     "title": "定期的に何度も読み返している個人的名エントリを置いておく",
     "url": "https://blog.inorinrinrin.com/entry/2025/01/25/101859",
-    "count": 1720
+    "count": 1719
   },
   {
     "title": "生まれてこのかた神戸民のワイが教える本当の神戸観光ガイド",
@@ -384,6 +384,11 @@ export const AllHatenaBookmarkData = [
   {
     "title": "App Routerにおけるリクエストウォーターフォールとストリーミング",
     "url": "https://zenn.dev/yskn_sid25/articles/92ed5fd10338ef",
+    "count": 2
+  },
+  {
+    "title": "Vitestで書いたテストに対してStrykerを利用したMutation Testingを試してみる",
+    "url": "https://zenn.dev/yskn_sid25/articles/8fa18a5a94ec77",
     "count": 2
   },
   {
